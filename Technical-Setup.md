@@ -18,7 +18,7 @@ It is deployed as a static site through **GitHub Pages**.
 
 - **Site name:** ACM CTF 2.0
 - **Site description:** Official website for ACM CTF 2.0 cybersecurity competition
-- **Site URL:** https://shoug-alomran.github.io/acm-ctf2-web/
+- **Site URL:** https://psu-acm.shoug-tech.com/
 - **Repository URL:** https://github.com/Shoug-Alomran/acm-ctf2-web
 - **Repository name:** acm-ctf2-web
 
